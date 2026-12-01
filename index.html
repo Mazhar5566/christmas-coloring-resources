@@ -1,0 +1,679 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Little Christmas Activity Guide | Holiday Fun for Families</title>
+
+  <meta name="description" content="Discover simple Christmas activities, creative ideas, and festive ways to spend quality time with children and family during the holiday season.">
+
+  <meta name="theme-color" content="#123b30">
+
+  <style>
+    :root {
+      --green: #123b30;
+      --green-light: #1d5947;
+      --red: #b94343;
+      --gold: #e7b75c;
+      --cream: #fffaf0;
+      --text: #29352e;
+      --muted: #69766d;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--red);
+      font-weight: bold;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: var(--green);
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    .navbar {
+      background: var(--green);
+      padding: 17px 0;
+      color: white;
+    }
+
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-label {
+      color: #e9d9b8;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    /* Hero */
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, #ffffff15 0 4px, transparent 5px),
+        linear-gradient(135deg, #123b30, #205642);
+      color: white;
+      padding: 90px 0 85px;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      align-items: center;
+      gap: 45px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-family: Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5.5vw, 65px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+      font-weight: 500;
+    }
+
+    .hero p {
+      color: #e1eae3;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      max-width: 570px;
+      line-height: 1.8;
+    }
+
+    .hero-art {
+      text-align: center;
+      font-size: 125px;
+      line-height: 1.3;
+      background: #ffffff12;
+      border: 1px solid #ffffff25;
+      border-radius: 30px;
+      padding: 35px 15px;
+    }
+
+    .hero-art small {
+      display: block;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+
+    /* Intro strip */
+
+    .intro-strip {
+      background: white;
+      padding: 25px 0;
+      border-bottom: 1px solid #eee8da;
+    }
+
+    .intro-strip p {
+      text-align: center;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    /* Main sections */
+
+    section.content-section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading span {
+      color: var(--red);
+      text-transform: uppercase;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: clamp(29px, 4vw, 40px);
+      color: var(--green);
+      line-height: 1.2;
+      margin: 12px 0 15px;
+      font-weight: 500;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+    }
+
+    .text-content {
+      max-width: 790px;
+      margin: auto;
+    }
+
+    .text-content p {
+      margin-bottom: 18px;
+      font-size: 16px;
+    }
+
+    .text-content h3 {
+      font-size: 23px;
+      color: var(--green);
+      margin: 30px 0 12px;
+      font-weight: 500;
+    }
+
+    /* Activity cards */
+
+    .activity-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .activity-card {
+      background: white;
+      border: 1px solid #eee8da;
+      border-radius: 16px;
+      padding: 28px 23px;
+      transition: transform .2s ease;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .activity-icon {
+      font-size: 36px;
+      margin-bottom: 14px;
+    }
+
+    .activity-card h3 {
+      color: var(--green);
+      font-size: 21px;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .activity-card p {
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* Highlight section */
+
+    .highlight {
+      background: #f1eee3;
+    }
+
+    .tip-box {
+      background: white;
+      border-left: 4px solid var(--gold);
+      border-radius: 5px;
+      padding: 24px;
+      margin: 25px 0;
+    }
+
+    .tip-box strong {
+      color: var(--green);
+    }
+
+    /* Materials */
+
+    .materials {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+    }
+
+    .materials-list {
+      list-style: none;
+    }
+
+    .materials-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #e9e3d7;
+      font-family: Arial, sans-serif;
+    }
+
+    .materials-list li::before {
+      content: "✓";
+      color: var(--green-light);
+      font-weight: bold;
+      margin-right: 12px;
+    }
+
+    .materials-art {
+      background: #f4e5d4;
+      padding: 55px 20px;
+      border-radius: 20px;
+      text-align: center;
+      font-size: 75px;
+    }
+
+    /* Family section */
+
+    .family-section {
+      background: var(--green);
+      color: white;
+      text-align: center;
+    }
+
+    .family-section h2 {
+      color: white;
+    }
+
+    .family-section p {
+      color: #dce8df;
+      max-width: 730px;
+      margin: auto;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #0d2d24;
+      color: #dce8df;
+      padding: 35px 0;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 750px) {
+      .hero {
+        padding: 65px 0;
+      }
+
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .hero-art {
+        font-size: 85px;
+        padding: 20px;
+      }
+
+      .activity-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .materials {
+        grid-template-columns: 1fr;
+      }
+
+      section.content-section {
+        padding: 55px 0;
+      }
+
+      .nav-label {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">✦ Christmas at Home</a>
+      <span class="nav-label">IDEAS • CREATIVITY • FAMILY</span>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+
+      <div>
+        <div class="eyebrow">A little holiday inspiration</div>
+
+        <h1>Making Christmas More Creative & Meaningful</h1>
+
+        <p>
+          The holiday season is about more than decorations and gifts.
+          It is also a wonderful opportunity to slow down, spend time
+          together, and enjoy simple creative activities with family.
+        </p>
+      </div>
+
+      <div class="hero-art">
+        🎄
+        <small>THE JOY OF CHRISTMAS</small>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="intro-strip">
+    <div class="container">
+      <p>
+        Simple ideas for creating memorable moments throughout the
+        Christmas season.
+      </p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Introduction -->
+
+    <section class="content-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <span>Welcome</span>
+          <h2>Enjoy the Little Things This Christmas</h2>
+          <p>
+            Sometimes the simplest activities become the most
+            memorable holiday traditions.
+          </p>
+        </div>
+
+        <div class="text-content">
+          <p>
+            Christmas brings a special atmosphere to homes.
+            Families decorate their spaces, prepare festive food,
+            exchange gifts, and look for enjoyable ways to celebrate.
+            For children, this time of year can be especially exciting.
+          </p>
+
+          <p>
+            One way to make the season more engaging is to introduce
+            small creative activities. They do not need expensive
+            supplies or complicated preparation. A few sheets of
+            paper, some coloring materials, and a little imagination
+            can be enough to get started.
+          </p>
+
+          <p>
+            These activities can also give families a chance to put
+            away their screens for a while and enjoy something
+            together at home.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Activities -->
+
+    <section class="content-section highlight">
+      <div class="container">
+
+        <div class="section-heading">
+          <span>Get creative</span>
+          <h2>Three Simple Christmas Activities</h2>
+          <p>
+            Easy ways to bring a little extra creativity into your
+            holiday routine.
+          </p>
+        </div>
+
+        <div class="activity-grid">
+
+          <article class="activity-card">
+            <div class="activity-icon">🎨</div>
+            <h3>Creative Coloring Time</h3>
+            <p>
+              Set aside a quiet afternoon for drawing and coloring.
+              Children can experiment with colors, create their own
+              holiday scenes, and decorate their artwork.
+            </p>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-icon">✂️</div>
+            <h3>DIY Holiday Decorations</h3>
+            <p>
+              Use paper, ribbons, cardboard, and other simple craft
+              materials to make handmade ornaments and festive
+              decorations for the home.
+            </p>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-icon">🎁</div>
+            <h3>Handmade Gift Ideas</h3>
+            <p>
+              Encourage children to make greeting cards, small
+              drawings, or personalized gift tags for friends
+              and family members.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Coloring section -->
+
+    <section class="content-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <span>A creative afternoon</span>
+          <h2>Why Coloring Makes a Lovely Holiday Activity</h2>
+        </div>
+
+        <div class="text-content">
+
+          <p>
+            Coloring is an accessible activity that can be enjoyed
+            by children of different ages. It gives them an opportunity
+            to explore colors, practice hand coordination, and express
+            their creativity at their own pace.
+          </p>
+
+          <p>
+            Christmas-themed illustrations make the activity even
+            more enjoyable. Familiar holiday subjects such as
+            Christmas trees, snowmen, ornaments, presents, and
+            reindeer provide plenty of inspiration.
+          </p>
+
+          <h3>Finding Designs to Color</h3>
+
+          <p>
+            Choosing suitable designs is an important part of
+            planning a coloring activity. Younger children may
+            enjoy larger shapes and simpler outlines, while older
+            kids might prefer more detailed illustrations.
+          </p>
+
+          <p>
+            If you are looking for festive designs to use during
+            a family activity, you can explore these
+            <a href="https://christmascoloringpage.org/"
+               target="_blank"
+               rel="noopener noreferrer">Christmas coloring pages</a>.
+            Having a selection of holiday-themed illustrations
+            makes it easier to plan a creative afternoon at home.
+          </p>
+
+          <p>
+            Let children choose the pictures they like rather
+            than asking everyone to follow the same design.
+            Giving them freedom to experiment can make the
+            experience more enjoyable.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials -->
+
+    <section class="content-section highlight">
+      <div class="container">
+
+        <div class="section-heading">
+          <span>Getting started</span>
+          <h2>Prepare a Small Christmas Art Corner</h2>
+          <p>
+            You do not need a dedicated art room. A small table
+            and a few basic supplies will do.
+          </p>
+        </div>
+
+        <div class="materials">
+
+          <div>
+            <h3 style="color:#123b30; margin-bottom:15px;">
+              Useful Supplies
+            </h3>
+
+            <ul class="materials-list">
+              <li>Plain paper and printed activity sheets</li>
+              <li>Colored pencils and crayons</li>
+              <li>Washable markers</li>
+              <li>Child-safe scissors</li>
+              <li>Glue sticks and craft paper</li>
+              <li>A folder for finished artwork</li>
+            </ul>
+          </div>
+
+          <div class="materials-art">
+            🖍️ ✏️ 🎨
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Helpful tips -->
+
+    <section class="content-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <span>Helpful suggestions</span>
+          <h2>Make the Activity Enjoyable for Everyone</h2>
+        </div>
+
+        <div class="text-content">
+
+          <h3>Keep the Setup Simple</h3>
+          <p>
+            Arrange the supplies before starting so children
+            can easily find what they need. Keeping everything
+            in one place also makes cleaning up easier.
+          </p>
+
+          <h3>Allow Room for Imagination</h3>
+          <p>
+            Not every Christmas tree needs to be green, and
+            not every snowman needs to be white. Let children
+            choose their own colors and create something unique.
+          </p>
+
+          <h3>Display Their Finished Work</h3>
+          <p>
+            Give children a place to display their artwork.
+            A refrigerator, bedroom wall, or small art board
+            can become a lovely collection of holiday memories.
+          </p>
+
+          <div class="tip-box">
+            <strong>A small reminder:</strong>
+            The goal is not to create perfect artwork.
+            It is to enjoy the time spent creating it together.
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+
+    <section class="content-section family-section">
+      <div class="container">
+
+        <div style="font-size:45px; margin-bottom:15px;">
+          ✨ 🎄 ✨
+        </div>
+
+        <h2>Make Time for a Little Holiday Creativity</h2>
+
+        <p>
+          Whether it is coloring, crafting, decorating, or making
+          handmade cards, small activities can turn ordinary
+          afternoons into meaningful family moments.
+          Enjoy the process, celebrate the little creations,
+          and make this Christmas a memorable one.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Christmas at Home</p>
+      <p>Creative inspiration for a joyful holiday season.</p>
+      <p>© 2026 Christmas at Home. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
